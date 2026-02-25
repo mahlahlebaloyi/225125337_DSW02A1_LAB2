@@ -1,0 +1,11 @@
+.id{background: yellow; display: grid;}
+div{border: 2px solid black;}
+body{font-family: "Comic Sans Ms";}
+/*#H{width: 33.33%; margin: 0 auto; text-align: center;display: flex;}*/
+/*.class{display: grid;  grid-template-columns: 1fr auto;}*/
+body > div{display: grid; gap: 0;}
+body>div >div:nth-child(2){display: flex;
+justify-content: flex-end; gap: 0px;}
+.class{display: grid;  grid-template-columns: 1fr auto;}
+.class span:last-child{font-style: italic;}
+#H{width: 33.33%; margin: 0 auto; text-align: center;display: flex;}
